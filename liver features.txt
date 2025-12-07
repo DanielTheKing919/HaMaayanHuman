@@ -1,0 +1,65 @@
+1. Metabolic Regulation
+Carbohydrate metabolism
+Stores glucose as glycogen
+Breaks down glycogen into glucose
+Makes new glucose from amino acids/lactate (gluconeogenesis)
+Lipid metabolism
+Produces cholesterol
+Produces triglycerides
+Synthesizes lipoproteins (HDL, LDL, VLDL)
+Breaks down fatty acids for energy (β-oxidation)
+Protein metabolism
+Converts ammonia → urea (safe for excretion)
+Synthesizes most blood proteins (albumin, clotting factors, transport proteins)
+
+2. Detoxification & Biotransformation
+Neutralizes toxins, drugs, alcohol, hormones, and metabolic byproducts
+Phase I reactions: oxidation, reduction, hydrolysis
+Phase II reactions: conjugation (makes substances easier to excrete)
+Breaks down old or excess hormones (estrogen, insulin, cortisol, thyroid hormones)
+Filters blood arriving from the digestive tract to remove pathogens and debris (via Kupffer cells)
+
+3. Bile Production & Excretion
+Produces bile (bile salts, bilirubin, cholesterol)
+Emulsifies fats for digestion and absorption
+Eliminates waste products (cholesterol, bilirubin, certain drugs)
+
+4. Storage
+Glycogen (glucose reserves)
+Fat-soluble vitamins (A, D, E, K)
+Water-soluble vitamin B12
+Minerals (iron, copper)
+Blood reservoir (can store ~10% of blood volume)
+
+5. Immune Functions
+Kupffer cells remove bacteria, dead cells, and foreign particles
+Produces immune proteins (acute-phase proteins, complement proteins)
+Supports systemic inflammation response
+
+6. Hematologic Functions
+Produces clotting factors (I, II, V, VII, IX, X, XI)
+Produces fibrinogen and anticoagulants (e.g., protein C/S)
+Breaks down old red blood cells (in collaboration with spleen)
+Processes bilirubin from hemoglobin
+
+7. Hormone Regulation
+Activates vitamin D (conversion to calcidiol)
+Helps regulate thyroid hormone availability
+Clears hormones from circulation (insulin, glucagon, aldosterone, etc.)
+
+8. Structural & Lipid Synthesis
+Creates components for cell membranes (phospholipids, cholesterol)
+Creates certain proteins for tissue repair
+
+9. Blood Sugar & Energy Balancing
+Acts as the central controller of:
+Blood glucose
+Ketone body production
+Nutrient distribution post-meal
+
+10. Miscellaneous / Less-Known Tasks
+Produces angiotensinogen (blood pressure regulation)
+Synthesizes IGF-1 (growth hormone pathway)
+Processes alcohol via alcohol dehydrogenase
+Adjusts iron levels via hepcidin
+Maintains plasma oncotic pressure via albumin production
