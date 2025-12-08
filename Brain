@@ -1,0 +1,32 @@
+class brain:
+    def __init__(self,iq,age,memory,creativity):
+        self.iq=iq
+        self.age=age
+        self.memory=memory
+        self.creativity=creativity
+        
+    def __str__(self):
+        return f"brain info:\niq:{self.iq}\nage:{self.age}\nmemory:{self.memory}\ncreativity:{self.creativity}"
+    
+    def thinking(self,th):
+        print("the brain is thinking about",th)
+
+    def emotion(self,em):
+        print("the brain is experiencing",em)
+
+    def learn(self,sub):
+        print("the brain is learning",sub)
+
+
+
+iq=int(input("enter the iq level "))
+age=input("enter your age ")
+memory=input("enter the memory strength ")
+creativity=int(input("enter the creativity from 1-10 "))
+
+my_brain=brain(iq,age,memory,creativity)
+print(my_brain)
+
+my_brain.thinking(input("enter a thought"))
+my_brain.emotion(input("enter an emotion"))
+my_brain.learn(input("enter a subject"))
